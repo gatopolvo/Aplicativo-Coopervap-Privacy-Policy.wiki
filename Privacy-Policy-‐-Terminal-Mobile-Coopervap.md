@@ -17,7 +17,7 @@ The main features of the application include:
 * Checking **product stock levels**
 * Viewing **internal and external product movement records**
 
-All information displayed in the application originates from the company's internal ERP system (Protheus).
+All information displayed in the application originates from the company's internal ERP system (TOTVS' Protheus).
 
 ## 2. Information We Collect
 
