@@ -58,7 +58,7 @@ All information remains within the company's internal systems, except when discl
 
 Coopervap adopts appropriate technical and organizational measures to protect company data against unauthorized access, alteration, disclosure, or destruction.
 
-Access to the application is restricted to **authorized employees only** and may require authentication credentials.
+Access to the application is restricted to **authorized employees only** and requires authentication credentials.
 
 ## 7. Data Storage
 
