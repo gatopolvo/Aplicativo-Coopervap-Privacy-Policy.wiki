@@ -1,10 +1,10 @@
-# Privacy Policy – XESPE Internal Application
+# Privacy Policy – Cooperativa Agropecuária do Vale do Paracatu Internal Application
 
 **Last updated:** March 5, 2026
 
-This Privacy Policy describes how information is handled in the internal mobile application developed and provided by **XESPE** ("Company").
+This Privacy Policy describes how information is handled in the internal mobile application developed and provided by **Cooperativa Agropecuária do Vale do Paracatu** ("Coopervap").
 
-This application is intended **exclusively for authorized employees of XESPE** and is used for internal operational purposes. It is not designed for public use.
+This application is intended **exclusively for authorized employees of Coopervap** and is used for internal operational purposes. It is not designed for public use.
 
 ## 1. Purpose of the Application
 
@@ -56,7 +56,7 @@ All information remains within the company's internal systems, except when discl
 
 ## 6. Data Security
 
-XESPE adopts appropriate technical and organizational measures to protect company data against unauthorized access, alteration, disclosure, or destruction.
+Coopervap adopts appropriate technical and organizational measures to protect company data against unauthorized access, alteration, disclosure, or destruction.
 
 Access to the application is restricted to **authorized employees only** and may require authentication credentials.
 
@@ -74,8 +74,8 @@ The most recent version will always be made available to users.
 
 ## 9. Contact
 
-If you have any questions regarding this Privacy Policy or the handling of information within the application, please contact the IT department of **XESPE**.
+If you have any questions regarding this Privacy Policy or the handling of information within the application, please contact the IT department of **Coopervap**.
 
 ---
 
-**XESPE – Internal Corporate Application**
+**Cooperativa Agropecuária do Vale do Paracatu – Internal Corporate Application**
